@@ -1,0 +1,10 @@
+fullName = input("Enter Your Full Name: ").strip().title()
+email = input("Enter Your Email: ").strip().lower().replace(" ", "")
+phoneNumber = input("Enter Your Phone Number: ").replace(" ", "")
+city = input("Enter Your City: ").strip().title()
+username = email.split("@")[0]
+print("-"*50)
+print(f"Full name:{fullName} \nEmail:{email} \nUsername: {username} \nCity: {city}")
+print("-"*50)
+phoneNumber = phoneNumber.isdigit()
+print("Phone Has Only Digits:", phoneNumber)
